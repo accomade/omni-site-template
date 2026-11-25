@@ -21,8 +21,8 @@ importers:
         specifier: ^0.33.0
         version: 0.33.0
       accomadesc:
-        specifier: ^0.4.39
-        version: 0.4.39(@sveltejs/kit@3.4.0(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)
+        specifier: ^0.4.40
+        version: 0.4.40(@sveltejs/kit@3.4.0(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)
       gdpr-cooco-banner:
         specifier: ^0.0.13
         version: 0.0.13(svelte@5.59.1)
@@ -278,8 +278,8 @@ packages:
   '@types/node@26.6.7':
     resolution: {integrity: sha512-tovuRfrUILu6v46bMG+BgXxMvsqPBx2WO2as8Rpln+JTff1dbexMtAM4KFTejmL0axsnSWViCW7MecUQpLuBRA==}
 
-  accomadesc@0.4.39:
-    resolution: {integrity: sha512-EE9/yudE0z6lYzcAyrL+n6NQ6Jle9+QjWOECYbWVxAL6nR27HroILqjOLcRGVE+pxVmjTEQmxHYH64NcYvICEg==}
+  accomadesc@0.4.40:
+    resolution: {integrity: sha512-qmGD+guRaBZLX+pU3yGdINB+9v3ITOawWMS7od56VfKPAxkjsALEVHCHBQ+XdyALEVyDs6hHJmnAiO/WwOwhQg==}
     peerDependencies:
       '@sveltejs/kit': ^3.0.1
       svelte: ^5.0.0
@@ -758,7 +758,7 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  accomadesc@0.4.39(@sveltejs/kit@3.4.0(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1):
+  accomadesc@0.4.40(@sveltejs/kit@3.4.0(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1):
     dependencies:
       '@fontsource/raleway': 5.3.0
       '@sveltejs/kit': 3.4.0(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.1)(vite@8.3.8(@types/node@26.6.7)))(svelte@5.59.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.7))
